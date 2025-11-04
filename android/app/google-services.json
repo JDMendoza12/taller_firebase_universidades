@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "568573755811",
+    "project_id": "universidades-flutter",
+    "storage_bucket": "universidades-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568573755811:android:0d67ed23989a6727f9da16",
+        "android_client_info": {
+          "package_name": "com.example.universidades_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDySXaUL8a9zxF6EeN_FscKWgO5NlPMwqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
